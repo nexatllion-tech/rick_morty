@@ -1,0 +1,86 @@
+.titulo {
+    text-align: center;
+}
+
+.subtitulo {
+    text-align: center;
+}
+
+.label {
+    all: unset;
+    padding-left: 15px;
+    margin-top: 1px;
+    background-color: rgba(3, 1, 24, 0.644);
+    font-size: 20px;
+    padding-bottom: 10px;
+    border-radius: 4px;
+
+}
+
+
+.foto {
+    width: 100%;
+    display: block;
+    height: auto;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.tarjeta {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    margin-left: 20px;
+    margin-right: 20px;
+
+    border: solid saddlebrown 0px;
+    border-radius: 10px;
+    background-color: rgba(3, 1, 24, 0.644);
+}
+
+.tarjeta:hover {
+    background-color: rgb(33, 53, 110);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+    transform: scale(1.05);
+}
+
+.nombre {
+    font-weight: bold;
+    font-size: large;
+    margin-left: 10px;
+    margin-top: 5px;
+}
+
+.estado {
+
+    border-radius: 5px;
+    display: inline-block;
+    padding: 4px;
+
+    margin-left: 10px;
+}
+
+.estado.alive {
+    background-color: rgb(9, 211, 70);
+
+    color: rgb(255, 255, 255);
+
+}
+
+.estado.dead {
+    background-color: rgb(255, 2, 86);
+    border-radius: 5px;
+    display: inline-block;
+    padding: 4px;
+    color: rgb(255, 255, 255);
+    margin-left: 10px;
+}
+
+.estado.unknown {
+    background-color: rgb(61, 57, 58);
+    border-radius: 5px;
+    display: inline-block;
+    padding: 4px;
+    color: rgb(255, 255, 255);
+    margin-left: 10px;
+}
+
